@@ -1,6 +1,7 @@
 # Shopping App
 
 An e-commerce interface built with React, using product data from the Fake Store API.
+**Live Demo:** https://shoping-app-vite.netlify.app/
 
 ## Features
 - Product listing with live search and category filters, synced with URL search parameters
