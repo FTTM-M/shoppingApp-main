@@ -1,16 +1,17 @@
-# React + Vite
+# Shopping App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An e-commerce interface built with React, using product data from the Fake Store API.
 
-Currently, two official plugins are available:
+## Features
+- Product listing with live search and category filters, synced with URL search parameters
+- Product detail page with image, description, category and price
+- Shopping cart with add, remove, increase and decrease quantity
+- Checkout page with item quantity, total price and order status
+- Loading state while products are fetched
+- Client-side routing between the products, details, checkout and 404 pages
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech stack
+React · Vite · JavaScript · Redux Toolkit · React Router · Axios · CSS Modules · React Icons
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## What I practiced
+Managing cart and product state with Redux Toolkit, fetching data with Axios and createAsyncThunk, and building a component-based shop UI.
